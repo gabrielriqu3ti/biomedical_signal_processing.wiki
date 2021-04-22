@@ -1,5 +1,3 @@
-# Goldman Equation
-
 The **Goldman Equation** allows us to calculate the resting membrane potential for a given set of monovalent ions separated by a phospholipid membrane with ion channels selectively permeable to these ions and is given by:
 
 <img src="https://latex.codecogs.com/svg.image?\inline&space;E_{R}&space;=&space;\frac{RT}{F}&space;\ln{\frac{\sum{P_{cation_i}&space;[cation]_{out_i}}&space;&plus;&space;\sum{P_{anion_i}&space;[anion]_{in_i}}}{\sum{P_{cation_i}&space;[cation]_{in_i}}&space;&plus;&space;\sum{P_{anion_i}&space;[anion]_{out_i}}}}" title="\inline E_{R} = \frac{RT}{F} \ln{\frac{\sum{P_{cation_i} [cation]_{out_i}} + \sum{P_{anion_i} [anion]_{in_i}}}{\sum{P_{cation_i} [cation]_{in_i}} + \sum{P_{anion_i} [anion]_{out_i}}}}" />
