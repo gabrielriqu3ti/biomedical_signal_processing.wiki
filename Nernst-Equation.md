@@ -1,5 +1,3 @@
-# Nernst Equation
-
 The **Nernst Equation** allows us to calculate the equilibrium potential for a given ion separated by a phospholipid membrane with ion channels selectively permeable to that ion and is given by:
 
 <img src="https://latex.codecogs.com/svg.image?\inline&space;E_{ion}&space;=&space;\frac{RT}{zF}&space;\ln{\frac{[ion]_{out}}{[ion]_{in}}}" title="\inline E_{ion} = \frac{RT}{zF} \ln{\frac{[ion]_{out}}{[ion]_{in}}}" />
