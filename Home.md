@@ -4,3 +4,9 @@ The available projects are:
 
 - [Nernst Equation](https://github.com/gabrielriqu3ti/biomedical_signal_processing/wiki/Nernst-Equation)
 - [Goldman Equation](https://github.com/gabrielriqu3ti/biomedical_signal_processing/wiki/Goldman-Equation)
+
+You can run an application of each project from the main application by running:
+
+```
+python main_app.py
+```
